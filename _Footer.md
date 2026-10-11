@@ -1,0 +1,1 @@
+[LegendaryTools repository](https://github.com/LeGustaVinho/legendary-tools-common) · [Home](https://github.com/LeGustaVinho/legendary-tools-common/wiki/Home) · [Feature Catalog](https://github.com/LeGustaVinho/legendary-tools-common/wiki/Feature-Catalog) · [Common Combinations](https://github.com/LeGustaVinho/legendary-tools-common/wiki/Common-Combinations)
